@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id" data-page="home">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fadhil Saputro · Ruang Karya</title>
+<meta name="description" content="Ruang Karya Fadhil Saputro: proyek web, aplikasi, dan desain antarmuka.">
+<meta name="theme-color" content="#b3b8c2">
+<link rel="icon" href="assets/icon.svg">
+<link rel="preload" href="assets/fonts/familjen-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/special-gothic-expanded-one.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/content.js"></script>
+<script src="js/lang.js"></script>
+<script src="js/boot.js"></script>
+</head>
+<body>
+<a class="skip" href="#main" data-t>Langsung ke konten</a>
+<noscript><p class="noscript">Isi halaman ini memerlukan JavaScript.</p></noscript>
+<div class="curtain" id="curtain" aria-hidden="true"><span data-t>Beranda</span></div>
+
+<header class="top">
+  <a class="brand" href="index.html" aria-current="page"><span data-text="name" translate="no">Fadhil Saputro</span><span class="job" aria-hidden="true"></span></a>
+  <nav aria-label="Navigasi utama" data-t-label>
+    <a href="project.html" data-t>Proyek</a>
+    <a href="about.html" data-t>Tentang</a>
+    <a href="contact.html" data-t>Kontak</a>
+  </nav>
+</header>
+<script>translate()</script>
+
+<main id="main" tabindex="-1">
+<section class="intro" aria-labelledby="title">
+    <h1 class="sr" id="title" translate="no" data-text="name"></h1>
+    <p class="place" data-in><span data-text="location"></span><br><time data-clock></time></p>
+    <div class="role" data-in><svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 7v12H7"/></svg><p data-text="role"></p></div>
+    <div class="stage" id="hero" aria-hidden="true">
+      <div class="name"><div class="track"></div></div>
+      <img class="figure" alt="" fetchpriority="high" hidden>
+      <div class="over"><div class="name"><div class="track"></div></div></div>
+    </div>
+    <button class="pause" id="pause" type="button"></button>
+  </section>
+  <section class="hello" aria-labelledby="hello-title">
+    <div class="curve up" aria-hidden="true"></div>
+    <h2 id="hello-title" data-text="tagline" data-reveal></h2>
+    <p class="hello-side" data-text="intro" data-reveal></p>
+  </section>
+  <section class="recent" id="recent" aria-labelledby="recent-title">
+    <div class="list-head">
+      <h2 id="recent-title" data-reveal data-t>Proyek pilihan</h2>
+      <button class="sound" id="sound" type="button" role="switch" aria-checked="false" hidden><svg viewBox="0 0 36 12" aria-hidden="true"><path d="M1 6H35"/><path d="M1 6q4.25-9 8.5 0t8.5 0 8.5 0 8.5 0"/></svg><span data-t>Suara</span><span aria-hidden="true"></span></button>
+    </div>
+    <div class="strings"><ul class="list"></ul></div>
+    <div class="shot-panel" role="region" aria-label="Gambar proyek terpilih" data-t-label hidden></div>
+    <a class="pill fill" href="project.html" data-reveal><span data-t>Lihat semua proyek</span><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></i></a>
+  </section>
+  <section class="brief" aria-labelledby="brief-title">
+    <figure class="photo" data-photo="aboutPhoto" data-reveal></figure>
+    <div class="brief-text">
+      <h2 id="brief-title" data-text="aboutTitle" data-reveal></h2>
+      <p data-text="aboutShort" data-reveal></p>
+      <dl class="facts" id="facts"></dl>
+      <a class="round" href="about.html" data-reveal><span data-t>Tentang saya</span></a>
+    </div>
+    <div class="curve" aria-hidden="true"></div>
+  </section>
+</main>
+
+<script src="js/lenis.min.js"></script>
+<script src="js/main.js"></script>
+<script src="js/sound.js"></script>
+<script src="js/rows.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>

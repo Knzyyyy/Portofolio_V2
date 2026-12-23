@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id" data-page="contact">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kontak · Fadhil Saputro</title>
+<meta name="description" content="Ruang Karya Fadhil Saputro: proyek web, aplikasi, dan desain antarmuka.">
+<meta name="theme-color" content="#14171f">
+<link rel="icon" href="assets/icon.svg">
+<link rel="preload" href="assets/fonts/familjen-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/special-gothic-expanded-one.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/content.js"></script>
+<script src="js/lang.js"></script>
+<script src="js/boot.js"></script>
+</head>
+<body>
+<a class="skip" href="#main" data-t>Langsung ke konten</a>
+<noscript><p class="noscript">Isi halaman ini memerlukan JavaScript.</p></noscript>
+<div class="curtain" id="curtain" aria-hidden="true"><span data-t>Kontak</span></div>
+
+<header class="top">
+  <a class="brand" href="index.html"><span data-text="name" translate="no">Fadhil Saputro</span><span class="job" aria-hidden="true"></span></a>
+  <nav aria-label="Navigasi utama" data-t-label>
+    <a href="project.html" data-t>Proyek</a>
+    <a href="about.html" data-t>Tentang</a>
+    <a href="contact.html" aria-current="page" data-t>Kontak</a>
+  </nav>
+</header>
+<script>translate()</script>
+
+<main id="main" tabindex="-1">
+<section class="contact" aria-labelledby="title">
+    <header class="head">
+      <h1 id="title" data-in data-t>Mari berkarya bersama</h1>
+      <span class="face" id="face" aria-hidden="true" data-in></span>
+    </header>
+    <div class="talk" data-in>
+      <aside>
+        <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 7v12H7"/></svg>
+        <div><h2>Email</h2><p data-email></p></div>
+        <div><h2 data-t>Media sosial</h2><p class="links" data-social></p></div>
+        <div class="now"><h2 data-t>Waktu lokal</h2><p><time data-clock></time></p></div>
+      </aside>
+      <form id="form" novalidate>
+        <div class="field"><span class="no" aria-hidden="true">01</span><div><label for="f-name" data-t>Siapa nama Anda?</label><input id="f-name" placeholder="Nama lengkap" data-t-placeholder name="name" autocomplete="name" required minlength="2" maxlength="100"><p class="err" id="e-name"></p></div></div>
+        <div class="field"><span class="no" aria-hidden="true">02</span><div><label for="f-email" data-t>Apa email Anda?</label><input id="f-email" placeholder="nama@domain.com" data-t-placeholder name="email" type="email" autocomplete="email" spellcheck="false" required maxlength="200"><p class="err" id="e-email"></p></div></div>
+        <div class="field"><span class="no" aria-hidden="true">03</span><div><label for="f-organization"><span data-t>Dari organisasi mana?</span> <small data-t>(opsional)</small></label><input id="f-organization" placeholder="Kampus, komunitas, atau usaha" data-t-placeholder name="organization" autocomplete="organization" maxlength="150"><p class="err" id="e-organization"></p></div></div>
+        <div class="field"><span class="no" aria-hidden="true">04</span><div><label for="f-service" data-t>Layanan apa yang Anda butuhkan?</label><select id="f-service" name="service" required><option value="" data-t>Pilih layanan</option></select><p class="err" id="e-service"></p></div></div>
+        <div class="field"><span class="no" aria-hidden="true">05</span><div><label for="f-message" data-t>Ceritakan kebutuhan Anda</label><textarea id="f-message" placeholder="Halo Fadhil, saya butuh…" data-t-placeholder name="message" rows="3" required minlength="10" maxlength="3000"></textarea><p class="err" id="e-message"></p></div></div>
+        <div class="send">
+          <div>
+            <p id="form-status" role="status"></p>
+            <button class="copy" id="copy" type="button" hidden data-t>Salin isi pesan</button>
+          </div>
+          <button class="round" id="send" type="submit"><svg class="plane" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 3 10.5 13.5M21 3l-6.5 18-4-7.5L3 9.5z"/></svg><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M4.5 12.500l5 5L20 7"/></svg><span></span></button>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<script src="js/lenis.min.js"></script>
+<script src="js/main.js"></script>
+<script src="js/logic.js"></script>
+<script src="js/contact.js"></script>
+</body>
+</html>
